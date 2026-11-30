@@ -1,0 +1,8 @@
+{
+  "name": "Cadence",
+  "description": "A spaced repetition study planner for scheduling subjects, tracking exam deadlines, and mastering concepts with SM-2 active recall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
